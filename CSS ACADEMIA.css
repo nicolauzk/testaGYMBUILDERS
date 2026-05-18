@@ -1,0 +1,211 @@
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+  background-color: black;
+  padding: 20px 0;
+}
+
+.LOGO {
+  display: block;
+  margin: 0 auto;
+}
+
+/* MENU */
+
+.FRASE,
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+.FRASE {
+  margin-top: 20px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+/* HERO */
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 80px 100px;
+}
+
+.HOMEM {
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  position: relative;
+  left: 1080px;
+}
+
+/* SOBRE */
+
+.sobre {
+  color: white;
+  width: 500px;
+  transform: translateY(-500px);
+  position: relative;
+  left: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.sobre h2 {
+  font-size: 40px;
+  color: #f0b000;
+  margin-bottom: 20px;
+}
+
+.sobre p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.sobre button {
+  background: #f0b000;
+  color: black;
+  border: none;
+  padding: 15px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 1s;
+}
+
+.sobre button:hover {
+  transform: scale(1.1);
+  color: white;
+  background-color: #eeb10a;
+}
+
+/* FONTES */
+
+h1,
+h2,
+h3 {
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+p,
+a,
+button {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* EQUIPAMENTOS */
+
+.EQUIPA {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  width: 500px;
+  position: relative;
+  left: 1130px;
+  transform: translateY(-200px);
+}
+
+.EQUIPAMENTO {
+  max-width: 870px;
+  max-height: 700px;
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  transform: translateY(-800px);
+  position: relative;
+  left: 70px;
+}
+
+.EQUIPA h3 {
+  font-size: 40px;
+  color: #f0b000;
+  margin-bottom: 20px;
+}
+
+.EQUIPA p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: bold;
+}
+
+/* IMAGENS */
+
+.ACADEMIA {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  max-width: 100%;
+  transition: 1s;
+}
+
+.SUPLEMENTO {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  max-width: 100%;
+  transition: 1s;
+}
+
+.ACADEMIA:hover,
+.SUPLEMENTO:hover {
+  transform: scale(1.05);
+}
+
+/* FORMULÁRIO */
+
+.FORMULARIO {
+  display: flex;
+  
+}
+
+.FORMULARIO p {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+/* CERTIFICADOS */
+
+.certificados {
+  display: flex;
+
+}
+
+.CERTIFICADO,
+.CERTIFICADO2 {
+  width: 300px;
+  height: 200px;
+}
+
+/* DEBUG */
+
+* {
+  outline: 1px solid rgb(255, 0, 0);
+}
